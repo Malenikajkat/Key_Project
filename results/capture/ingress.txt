@@ -1,0 +1,3 @@
+# kubectl get ingress -n highload — 20:56:57
+NAME         CLASS   HOSTS              ADDRESS        PORTS   AGE
+go-service   nginx   go-service.local   192.168.49.2   80      7m27s

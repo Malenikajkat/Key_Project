@@ -1,0 +1,3 @@
+# kubectl top nodes — 20:56:58
+NAME       CPU(cores)   CPU%   MEMORY(bytes)   MEMORY%   
+minikube   4607m        28%    1661Mi          21%       

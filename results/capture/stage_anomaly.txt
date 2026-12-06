@@ -1,0 +1,1 @@
+PACER_RESULT avg_rps=297.81 p95_ms=98.38 mean_ms=42.95 total=13498 errors=0

@@ -1,0 +1,50 @@
+logger=ngalert.state.manager t=2026-12-05T17:52:31.642900165Z level=info msg="Warming state cache for startup"
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.643019754Z level=info msg=starting module=*pluginexternal.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.643074104Z level=info msg=starting module=*store.standardStorageService
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.643142281Z level=info msg=starting module=*cleanup.CleanUpService
+logger=grafanaStorageLogger t=2026-12-05T17:52:31.643226091Z level=info msg="Storage starting"
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.643237479Z level=info msg=starting module=*metrics.InternalMetricsService
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.64332248Z level=info msg=starting module=*notifications.NotificationService
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.643375284Z level=info msg=starting module=*service.DashboardServiceImpl
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.643462713Z level=info msg=starting module=*statscollector.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.64198978Z level=info msg=starting module=*anonimpl.AnonDeviceService
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.643607723Z level=info msg=starting module=*authimpl.UserAuthTokenService
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.643687965Z level=info msg=starting module=*loginattemptimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.642064797Z level=info msg=starting module=*supportbundlesimpl.Service
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.64200081Z level=info msg=starting module=*dynamic.KeyRetriever
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.642019036Z level=info msg=starting module=*updatemanager.PluginsService
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.642017772Z level=info msg=starting module=*remotecache.RemoteCache
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.643250436Z level=info msg=starting module=*updatemanager.GrafanaService
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.645573965Z level=info msg=starting module=*api.HTTPServer
+logger=ngalert.multiorg.alertmanager t=2026-12-05T17:52:31.647038778Z level=info msg="Starting MultiOrg Alertmanager"
+logger=backgroundsvcs.managerAdapter t=2026-12-05T17:52:31.647077645Z level=info msg="All modules healthy"
+logger=http.server t=2026-12-05T17:52:31.653662667Z level=info msg="HTTP Server Listen" address=[::]:3000 protocol=http subUrl= socket=
+logger=sqlstore.transactions t=2026-12-05T17:52:31.794702082Z level=info msg="Database locked, sleeping then retrying" error="database is locked" retry=0
+logger=sqlstore.transactions t=2026-12-05T17:52:31.819071568Z level=info msg="Database locked, sleeping then retrying" error="database is locked" retry=1
+logger=ngalert.state.manager t=2026-12-05T17:52:31.847223146Z level=info msg="State cache has been initialized" states=0 duration=204.318848ms
+logger=ngalert.scheduler t=2026-12-05T17:52:31.847386281Z level=info msg="Starting scheduler" tickInterval=10s maxAttempts=3
+logger=ngalert.scheduler t=2026-12-05T17:52:31.847748143Z level=info msg=starting component=ticker first_tick=2026-12-05T17:52:40Z
+logger=plugins.update.checker t=2026-12-05T17:52:35.944064509Z level=info msg="Update check succeeded" duration=4.298839267s
+logger=grafana.update.checker t=2026-12-05T17:52:36.464059403Z level=info msg="Update check succeeded" duration=4.818645171s
+logger=plugin.angulardetectorsprovider.dynamic t=2026-12-05T17:52:36.493019918Z level=info msg="Patterns update finished" duration=4.851114392s
+logger=plugin.installer t=2026-12-05T17:52:43.178076118Z level=info msg="Installing plugin" pluginId=grafana-metricsdrilldown-app version=
+logger=installer.fs t=2026-12-05T17:52:43.45833645Z level=info msg="Downloaded and extracted grafana-metricsdrilldown-app v2.5.1 zip successfully to /var/lib/grafana/plugins/grafana-metricsdrilldown-app"
+logger=plugins.registration t=2026-12-05T17:52:43.652103074Z level=info msg="Plugin registered" pluginId=grafana-metricsdrilldown-app
+logger=plugin.backgroundinstaller t=2026-12-05T17:52:43.652298168Z level=info msg="Plugin successfully installed" pluginId=grafana-metricsdrilldown-app version= duration=12.090666161s
+logger=plugin.backgroundinstaller t=2026-12-05T17:52:43.652363239Z level=info msg="Installing plugin" pluginId=grafana-lokiexplore-app version=
+logger=infra.usagestats t=2026-12-05T17:53:22.716695103Z level=info msg="Usage stats are ready to report"
+logger=plugin.installer t=2026-12-05T17:53:25.814727636Z level=info msg="Installing plugin" pluginId=grafana-lokiexplore-app version=
+logger=installer.fs t=2026-12-05T17:53:26.341666386Z level=info msg="Downloaded and extracted grafana-lokiexplore-app v2.6.0 zip successfully to /var/lib/grafana/plugins/grafana-lokiexplore-app"
+logger=plugins.registration t=2026-12-05T17:53:26.59653919Z level=info msg="Plugin registered" pluginId=grafana-lokiexplore-app
+logger=plugin.backgroundinstaller t=2026-12-05T17:53:26.596665785Z level=info msg="Plugin successfully installed" pluginId=grafana-lokiexplore-app version= duration=42.944283911s
+logger=plugin.backgroundinstaller t=2026-12-05T17:53:26.596726017Z level=info msg="Installing plugin" pluginId=grafana-pyroscope-app version=
+logger=plugin.installer t=2026-12-05T17:53:48.376695183Z level=info msg="Installing plugin" pluginId=grafana-pyroscope-app version=
+logger=installer.fs t=2026-12-05T17:53:48.65839242Z level=info msg="Downloaded and extracted grafana-pyroscope-app v2.3.1 zip successfully to /var/lib/grafana/plugins/grafana-pyroscope-app"
+logger=plugins.registration t=2026-12-05T17:53:48.832621761Z level=info msg="Plugin registered" pluginId=grafana-pyroscope-app
+logger=plugin.backgroundinstaller t=2026-12-05T17:53:48.832961198Z level=info msg="Plugin successfully installed" pluginId=grafana-pyroscope-app version= duration=22.236213223s
+logger=plugin.backgroundinstaller t=2026-12-05T17:53:48.833020978Z level=info msg="Installing plugin" pluginId=grafana-exploretraces-app version=
+logger=plugin.installer t=2026-12-05T17:54:07.769776687Z level=info msg="Installing plugin" pluginId=grafana-exploretraces-app version=
+logger=installer.fs t=2026-12-05T17:54:08.046413627Z level=info msg="Downloaded and extracted grafana-exploretraces-app v2.2.1 zip successfully to /var/lib/grafana/plugins/grafana-exploretraces-app"
+logger=plugins.registration t=2026-12-05T17:54:08.227158589Z level=info msg="Plugin registered" pluginId=grafana-exploretraces-app
+logger=plugin.backgroundinstaller t=2026-12-05T17:54:08.227238615Z level=info msg="Plugin successfully installed" pluginId=grafana-exploretraces-app version= duration=19.394200982s
+logger=context userId=1 orgId=1 uname=admin t=2026-12-05T17:56:55.642703982Z level=info msg="Request Completed" method=POST path=/api/datasources status=409 remote_addr=127.0.0.1 time_ms=144 duration=144.796038ms size=59 referer= handler=/api/datasources/ status_source=server error="data source with the same name already exists"

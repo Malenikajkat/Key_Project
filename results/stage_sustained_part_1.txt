@@ -1,0 +1,9 @@
+Running 2m test @ http://127.0.0.1:9101/work?ms=1
+  4 threads and 400 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   638.94ms  753.00ms   5.00s    87.48%
+    Req/Sec   224.65     56.52   800.00     72.61%
+  106728 requests in 2.00m, 12.42MB read
+  Socket errors: connect 0, read 0, write 0, timeout 165
+Requests/sec:    888.67
+Transfer/sec:    105.88KB

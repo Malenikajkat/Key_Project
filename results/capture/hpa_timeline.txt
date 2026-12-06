@@ -1,0 +1,8 @@
+go-service   Deployment/go-service   cpu: 3%/70%   2     5     2     3m33s
+go-service   Deployment/go-service   cpu: 30%/70%   2     5     2     4m18s
+go-service   Deployment/go-service   cpu: 261%/70%   2     5     2     5m18s
+go-service   Deployment/go-service   cpu: 261%/70%   2     5     2     5m33s
+go-service   Deployment/go-service   cpu: 261%/70%   2     5     5     5m48s
+go-service   Deployment/go-service   cpu: 398%/70%   2     5     5     6m18s
+go-service   Deployment/go-service   cpu: 398%/70%   2     5     5     6m33s
+go-service   Deployment/go-service   cpu: 96%/70%    2     5     5     7m18s

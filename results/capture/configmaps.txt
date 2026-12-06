@@ -1,0 +1,4 @@
+# kubectl get configmap -n highload — 20:56:59
+NAME                DATA   AGE
+go-service-config   2      7m32s
+kube-root-ca.crt    1      7m33s

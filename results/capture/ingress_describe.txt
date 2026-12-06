@@ -1,0 +1,18 @@
+# kubectl describe ingress -n highload — 20:56:58
+Warning: v1 Endpoints is deprecated in v1.33+; use discovery.k8s.io/v1 EndpointSlice
+Name:             go-service
+Labels:           <none>
+Namespace:        highload
+Address:          192.168.49.2
+Ingress Class:    nginx
+Default backend:  <default>
+Rules:
+  Host              Path  Backends
+  ----              ----  --------
+  go-service.local  
+                    /   go-service:80 (10.244.0.15:8080,10.244.0.16:8080,10.244.0.17:8080 + 2 more...)
+Annotations:        <none>
+Events:
+  Type    Reason  Age                    From                      Message
+  ----    ------  ----                   ----                      -------
+  Normal  Sync    6m52s (x2 over 7m28s)  nginx-ingress-controller  Scheduled for sync

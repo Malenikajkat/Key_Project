@@ -1,0 +1,8 @@
+# kubectl get pods -n highload -o wide — 20:56:56
+NAME                          READY   STATUS    RESTARTS     AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+go-service-685877c58b-4kb67   1/1     Running   0            114s    10.244.0.15   minikube   <none>           <none>
+go-service-685877c58b-7cw8n   1/1     Running   0            7m28s   10.244.0.8    minikube   <none>           <none>
+go-service-685877c58b-nrvnq   1/1     Running   0            114s    10.244.0.17   minikube   <none>           <none>
+go-service-685877c58b-swv8b   1/1     Running   0            114s    10.244.0.16   minikube   <none>           <none>
+go-service-685877c58b-vlqz8   1/1     Running   1 (5m ago)   7m28s   10.244.0.7    minikube   <none>           <none>
+redis-0                       1/1     Running   0            7m12s   10.244.0.9    minikube   <none>           <none>

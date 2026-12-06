@@ -1,0 +1,16 @@
+# Values для helm-чарта prometheus-community/prometheus.
+# Аномалии > 5/мин — правило оповещения для Alertmanager.
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: service-anomalies
+        interval: 15s
+        rules:
+          - alert: HighAnomalyRate
+            expr: increase(simple_service_anomalies_total[2m]) > 10
+            for: 0s
+            labels:
+              severity: warning
+            annotations:
+              summary: "Аномалий больше 5 в минуту"
+              description: "Сервис simple-service фиксирует поток аномалий: {{ $value }} за минуту"

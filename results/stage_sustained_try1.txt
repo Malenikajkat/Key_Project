@@ -1,0 +1,21 @@
+# sustained (multi-pod port-forward, 2 под, инструмент wrk) — 20:56:03
+## part 0: pod go-service-685877c58b-7cw8n port 9100
+Running 2m test @ http://127.0.0.1:9100/work?ms=1
+  4 threads and 400 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   613.93ms  726.30ms   5.00s    87.94%
+    Req/Sec   229.15     56.38   630.00     72.66%
+  108681 requests in 2.00m, 12.64MB read
+  Socket errors: connect 0, read 0, write 0, timeout 266
+Requests/sec:    905.05
+Transfer/sec:    107.83KB
+## part 1: pod go-service-685877c58b-vlqz8 port 9101
+Running 2m test @ http://127.0.0.1:9101/work?ms=1
+  4 threads and 400 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency   638.94ms  753.00ms   5.00s    87.48%
+    Req/Sec   224.65     56.52   800.00     72.61%
+  106728 requests in 2.00m, 12.42MB read
+  Socket errors: connect 0, read 0, write 0, timeout 165
+Requests/sec:    888.67
+Transfer/sec:    105.88KB

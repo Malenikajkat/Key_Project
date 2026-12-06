@@ -1,0 +1,7 @@
+# Список отрисованных дашбордов — 20:56:59
+total 60
+drwxrwxr-x 2 malen malen  4096 дек  5 20:54 .
+drwxrwxr-x 5 malen malen  4096 дек  5 20:56 ..
+-rw-rw-r-- 1 malen malen 14505 дек  5 20:56 dashboard_anomalies.png
+-rw-rw-r-- 1 malen malen 18929 дек  5 20:56 dashboard_latency_p95.png
+-rw-rw-r-- 1 malen malen 14043 дек  5 20:56 dashboard_rps.png

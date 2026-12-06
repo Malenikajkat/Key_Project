@@ -1,0 +1,2 @@
+# GET /healthz через Ingress (с Host-заголовком) — 20:57:00
+ingress недоступен: host=go-service.local ip=нет

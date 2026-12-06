@@ -1,0 +1,4 @@
+# helm list -A — 20:56:58
+NAME      	NAMESPACE 	REVISION	UPDATED                                	STATUS  	CHART            	APP VERSION
+grafana   	monitoring	1       	2026-12-05 20:50:31.538143561 +0300 MSK	deployed	grafana-10.5.15  	12.3.1     
+prometheus	monitoring	1       	2026-12-05 20:50:20.531555374 +0300 MSK	deployed	prometheus-31.0.2	v3.16.0    

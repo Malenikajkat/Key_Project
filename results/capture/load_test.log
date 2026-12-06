@@ -1,0 +1,15 @@
+[20:53:02] URL сервиса: http://127.0.0.1:8080
+[20:53:02] Инструменты: wrk=1, paced-стадии: пейсер python3, fallback: hey
+[20:53:02] СТАДИЯ warmup: цель 200 RPS, 30 с, воркеров 100, /analyze (пейсер python3)
+[20:53:34] RESULT warmup avg_rps=196.73 p95_ms=688.23 total=6000
+[20:53:34] Sustained: каскад (Ingress -> port-forward по подам -> один port-forward)
+[20:53:37] Ingress недоступен: host=go-service.local ip=нет — sustained пойдёт через port-forward по подам
+[20:53:39] Живых подов go-service: 2
+[20:53:52]   проба wrk pod go-service-685877c58b-7cw8n (port 9100) -> 868.72 RPS
+[20:54:03]   проба wrk pod go-service-685877c58b-vlqz8 (port 9101) -> 847.91 RPS
+[20:54:03]   проба multi-port-forward суммарно -> 1716,63 RPS (2 под)
+[20:54:03] Выбран вариант sustained: multi (пробный RPS 1716,63)
+[20:56:03] RESULT sustained avg_rps=1793,72 p95_ms=0 total=215409 (вариант: multi, попытка 1)
+[20:56:03] СТАДИЯ anomaly: цель 300 RPS, 45 с, воркеров 100, /analyze (пейсер python3)
+[20:56:49] RESULT anomaly avg_rps=297.81 p95_ms=98.38 total=13498
+[20:56:49] Нагрузочный тест завершён

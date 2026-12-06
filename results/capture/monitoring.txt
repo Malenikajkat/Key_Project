@@ -1,0 +1,8 @@
+# kubectl get pods -n monitoring -o wide — 20:56:56
+NAME                                                 READY   STATUS    RESTARTS   AGE     IP             NODE       NOMINATED NODE   READINESS GATES
+grafana-57c78b8b5c-69xn2                             1/1     Running   0          6m24s   10.244.0.14    minikube   <none>           <none>
+prometheus-alertmanager-0                            2/2     Running   0          6m32s   10.244.0.12    minikube   <none>           <none>
+prometheus-kube-state-metrics-67df8f584c-mgghn       1/1     Running   0          6m32s   10.244.0.11    minikube   <none>           <none>
+prometheus-prometheus-node-exporter-tstwf            1/1     Running   0          6m32s   192.168.49.2   minikube   <none>           <none>
+prometheus-prometheus-pushgateway-7fb9d4849f-8rddp   1/1     Running   0          6m32s   10.244.0.10    minikube   <none>           <none>
+prometheus-server-74c9cf44c6-54nmz                   2/2     Running   0          6m32s   10.244.0.13    minikube   <none>           <none>

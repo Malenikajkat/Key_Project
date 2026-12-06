@@ -1,0 +1,28 @@
+time=2026-12-05T17:52:18.683Z level=INFO source=main.go:1793 msg="updated GOGC" old=100 new=75
+time=2026-12-05T17:52:18.684Z level=INFO source=main.go:830 msg="Leaving GOMAXPROCS=16: CPU quota undefined" component=automaxprocs
+time=2026-12-05T17:52:18.686Z level=INFO source=memlimit.go:177 msg="GOMEMLIMIT is updated" component=automemlimit package=github.com/KimMachineGun/automemlimit/memlimit GOMEMLIMIT=7270815744 previous=9223372036854775807
+time=2026-12-05T17:52:18.686Z level=INFO source=main.go:939 msg="Starting Prometheus Server" mode=server version="(version=3.16.0, branch=HEAD, revision=e2e28adeee2c5883d000fc82aca6008cfbf7e96d)"
+time=2026-12-05T17:52:18.686Z level=INFO source=main.go:944 msg="operational information" build_context="(go=go1.27.3, platform=linux/amd64, user=root@880187fc0808, date=20261105-15:13:16, tags=netgo,builtinassets)" host_details="(Linux 6.8.0-149-generic #149~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 20:58:45 UTC  x86_64 prometheus-server-74c9cf44c6-54nmz (none))" fd_limits="(soft=1048576, hard=1048576)" vm_limits="(soft=unlimited, hard=unlimited)"
+time=2026-12-05T17:52:19.051Z level=INFO source=web.go:731 msg="Start listening for connections" component=web address=0.0.0.0:9090
+time=2026-12-05T17:52:19.055Z level=INFO source=main.go:1521 msg="Starting TSDB ..."
+time=2026-12-05T17:52:19.060Z level=INFO source=tls_config.go:395 msg="Listening on" component=web address=[::]:9090
+time=2026-12-05T17:52:19.061Z level=INFO source=tls_config.go:398 msg="TLS is disabled." component=web http2=false address=[::]:9090
+time=2026-12-05T17:52:19.067Z level=INFO source=head.go:762 msg="Replaying on-disk memory mappable chunks if any" component=tsdb
+time=2026-12-05T17:52:19.068Z level=INFO source=head.go:847 msg="On-disk memory mappable chunks replay completed" component=tsdb duration=4.885µs
+time=2026-12-05T17:52:19.068Z level=INFO source=head.go:855 msg="Replaying WAL, this may take a while" component=tsdb
+time=2026-12-05T17:52:19.070Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=0 maxSegment=0 duration=2.651641ms
+time=2026-12-05T17:52:19.071Z level=INFO source=head.go:987 msg="WAL replay completed" component=tsdb checkpoint_replay_duration=89.238µs wal_replay_duration=2.79399ms wbl_replay_duration=213ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=4.885µs total_replay_duration=2.95461ms
+time=2026-12-05T17:52:19.081Z level=INFO source=main.go:1542 msg="filesystem information" fs_type=EXT4_SUPER_MAGIC
+time=2026-12-05T17:52:19.081Z level=INFO source=main.go:1545 msg="TSDB started"
+time=2026-12-05T17:52:19.081Z level=INFO source=main.go:1744 msg="Loading configuration file" filename=/etc/config/prometheus.yml
+time=2026-12-05T17:52:19.086Z level=INFO source=main.go:1148 msg="TSDB retention updated" duration=15d size=0B percentage=0
+time=2026-12-05T17:52:19.088Z level=INFO source=kubernetes.go:323 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=kubernetes-services
+time=2026-12-05T17:52:19.089Z level=INFO source=kubernetes.go:323 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=kubernetes-api-servers
+time=2026-12-05T17:52:19.090Z level=INFO source=kubernetes.go:323 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=kubernetes-nodes
+time=2026-12-05T17:52:19.090Z level=INFO source=kubernetes.go:323 msg="Using pod service account via in-cluster config" component="discovery manager scrape" discovery=kubernetes config=kubernetes-pods
+time=2026-12-05T17:52:19.103Z level=INFO source=kubernetes.go:323 msg="Using pod service account via in-cluster config" component="discovery manager notify" discovery=kubernetes config=config-0
+time=2026-12-05T17:52:19.115Z level=INFO source=main.go:1786 msg="Completed loading of configuration file" db_storage=227.415µs remote_storage=5.993µs web_handler=1.423µs query_engine=2.601µs scrape=965.382µs scrape_sd=3.571552ms notify=8.794063ms notify_sd=7.654711ms rules=7.231964ms tracing=17.81µs filename=/etc/config/prometheus.yml totalDuration=33.593341ms
+time=2026-12-05T17:52:19.115Z level=INFO source=main.go:1506 msg="Server is ready to receive web requests."
+time=2026-12-05T17:52:19.115Z level=INFO source=manager.go:235 msg="Starting rule manager..." component="rule manager"
+time=2026-12-05T17:53:49.740Z level=INFO source=main.go:1744 msg="Loading configuration file" filename=/etc/config/prometheus.yml
+time=2026-12-05T17:53:49.750Z level=INFO source=main.go:1786 msg="Completed loading of configuration file" db_storage=6.747µs remote_storage=5.754µs web_handler=2.42µs query_engine=2.526µs scrape=1.852ms scrape_sd=150.063µs notify=1.066865ms notify_sd=32.885µs rules=1.859919ms tracing=10.643µs filename=/etc/config/prometheus.yml totalDuration=10.076304ms

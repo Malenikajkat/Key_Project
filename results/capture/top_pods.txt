@@ -1,0 +1,8 @@
+# kubectl top pods -n highload — 20:56:58
+NAME                          CPU(cores)   MEMORY(bytes)   
+go-service-685877c58b-4kb67   11m          5Mi             
+go-service-685877c58b-7cw8n   674m         12Mi            
+go-service-685877c58b-nrvnq   11m          6Mi             
+go-service-685877c58b-swv8b   5m           3Mi             
+go-service-685877c58b-vlqz8   506m         22Mi            
+redis-0                       19m          4Mi             

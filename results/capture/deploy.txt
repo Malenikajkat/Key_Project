@@ -1,0 +1,3 @@
+# kubectl get deploy -n highload — 20:56:56
+NAME         READY   UP-TO-DATE   AVAILABLE   AGE
+go-service   5/5     5            5           7m28s

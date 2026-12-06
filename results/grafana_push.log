@@ -1,0 +1,4 @@
+datasource: HTTP 0 HTTP Error 409: Conflict
+Anomalies — простой сервис: HTTP 200 {"folderUid":"","id":1,"slug":"anomalies-e28094-prostoj-servis","status":"success","uid":"go-ano","url":"/d/go-ano/anomalies-e28094-prostoj-servis","version":1}
+Latency — простой сервис: HTTP 200 {"folderUid":"","id":2,"slug":"latency-e28094-prostoj-servis","status":"success","uid":"go-lat","url":"/d/go-lat/latency-e28094-prostoj-servis","version":1}
+RPS — простой сервис: HTTP 200 {"folderUid":"","id":3,"slug":"rps-e28094-prostoj-servis","status":"success","uid":"go-rps","url":"/d/go-rps/rps-e28094-prostoj-servis","version":1}

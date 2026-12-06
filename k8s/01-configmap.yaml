@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: go-service-config
+  namespace: highload
+data:
+  REDIS_ADDR: "redis-master.highload.svc.cluster.local:6379"
+  PORT: "8080"

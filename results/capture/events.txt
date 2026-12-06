@@ -1,0 +1,43 @@
+# kubectl get events -n highload --sort-by=.lastTimestamp — 20:56:59
+LAST SEEN   TYPE      REASON                         OBJECT                               MESSAGE
+7m31s       Normal    SuccessfulCreate               replicaset/go-service-685877c58b     Created pod: go-service-685877c58b-7cw8n
+7m31s       Normal    Scheduled                      pod/go-service-685877c58b-vlqz8      Successfully assigned highload/go-service-685877c58b-vlqz8 to minikube
+7m31s       Normal    SuccessfulCreate               replicaset/go-service-685877c58b     Created pod: go-service-685877c58b-vlqz8
+7m31s       Normal    ScalingReplicaSet              deployment/go-service                Scaled up replica set go-service-685877c58b from 0 to 2
+7m31s       Normal    Scheduled                      pod/go-service-685877c58b-7cw8n      Successfully assigned highload/go-service-685877c58b-7cw8n to minikube
+7m30s       Normal    Created                        pod/go-service-685877c58b-7cw8n      Container created
+7m30s       Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/go-service   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+7m30s       Normal    Pulled                         pod/go-service-685877c58b-7cw8n      Container image "go-service:v1" already present on machine and can be accessed by the pod
+7m30s       Warning   FailedGetResourceMetric        horizontalpodautoscaler/go-service   failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+7m29s       Normal    Started                        pod/go-service-685877c58b-7cw8n      Container started
+7m15s       Normal    Scheduled                      pod/redis-0                          Successfully assigned highload/redis-0 to minikube
+7m15s       Normal    SuccessfulCreate               statefulset/redis                    Create Pod redis-0 in StatefulSet redis successful
+7m14s       Normal    Pulling                        pod/redis-0                          Pulling image "redis:7-alpine"
+6m57s       Normal    Pulled                         pod/redis-0                          Successfully pulled image "redis:7-alpine" in 16.179s (16.179s including waiting). Image size: 16432706 bytes.
+6m57s       Normal    Created                        pod/redis-0                          Container created
+6m56s       Normal    Started                        pod/redis-0                          Container started
+6m53s       Normal    Sync                           ingress/go-service                   Scheduled for sync
+6m29s       Warning   FailedGetResourceMetric        horizontalpodautoscaler/go-service   failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+6m29s       Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/go-service   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+5m1s        Warning   Unhealthy                      pod/go-service-685877c58b-vlqz8      Liveness probe failed: Get "http://10.244.0.7:8080/healthz": dial tcp 10.244.0.7:8080: connect: connection refused
+5m          Normal    Started                        pod/go-service-685877c58b-vlqz8      Container started
+5m          Normal    Created                        pod/go-service-685877c58b-vlqz8      Container created
+5m          Normal    Pulled                         pod/go-service-685877c58b-vlqz8      Container image "go-service:v1" already present on machine and can be accessed by the pod
+2m18s       Warning   Unhealthy                      pod/go-service-685877c58b-vlqz8      Readiness probe failed: Get "http://10.244.0.7:8080/healthz": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+117s        Normal    SuccessfulRescale              horizontalpodautoscaler/go-service   New size: 5; reason: cpu resource utilization (percentage of request) above target
+117s        Normal    SuccessfulCreate               replicaset/go-service-685877c58b     Created pod: go-service-685877c58b-nrvnq
+117s        Normal    SuccessfulCreate               replicaset/go-service-685877c58b     Created pod: go-service-685877c58b-swv8b
+117s        Normal    SuccessfulCreate               replicaset/go-service-685877c58b     Created pod: go-service-685877c58b-4kb67
+117s        Normal    Scheduled                      pod/go-service-685877c58b-nrvnq      Successfully assigned highload/go-service-685877c58b-nrvnq to minikube
+117s        Normal    ScalingReplicaSet              deployment/go-service                Scaled up replica set go-service-685877c58b from 2 to 5
+117s        Normal    Scheduled                      pod/go-service-685877c58b-4kb67      Successfully assigned highload/go-service-685877c58b-4kb67 to minikube
+117s        Normal    Scheduled                      pod/go-service-685877c58b-swv8b      Successfully assigned highload/go-service-685877c58b-swv8b to minikube
+114s        Normal    Pulled                         pod/go-service-685877c58b-swv8b      Container image "go-service:v1" already present on machine and can be accessed by the pod
+114s        Normal    Pulled                         pod/go-service-685877c58b-nrvnq      Container image "go-service:v1" already present on machine and can be accessed by the pod
+113s        Normal    Started                        pod/go-service-685877c58b-nrvnq      Container started
+113s        Normal    Created                        pod/go-service-685877c58b-swv8b      Container created
+113s        Normal    Created                        pod/go-service-685877c58b-nrvnq      Container created
+113s        Normal    Started                        pod/go-service-685877c58b-swv8b      Container started
+113s        Normal    Created                        pod/go-service-685877c58b-4kb67      Container created
+113s        Normal    Pulled                         pod/go-service-685877c58b-4kb67      Container image "go-service:v1" already present on machine and can be accessed by the pod
+112s        Normal    Started                        pod/go-service-685877c58b-4kb67      Container started

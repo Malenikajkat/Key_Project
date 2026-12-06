@@ -1,0 +1,5 @@
+2026/12/05 17:55:07 simple-service запущен на :8080 (redis=redis-master.highload.svc.cluster.local:6379)
+2026/12/05 17:55:07 simple-service запущен на :8080 (redis=redis-master.highload.svc.cluster.local:6379)
+2026/12/05 17:51:59 simple-service запущен на :8080 (redis=redis-master.highload.svc.cluster.local:6379)
+2026/12/05 17:55:07 simple-service запущен на :8080 (redis=redis-master.highload.svc.cluster.local:6379)
+2026/12/05 17:49:30 simple-service запущен на :8080 (redis=redis-master.highload.svc.cluster.local:6379)
